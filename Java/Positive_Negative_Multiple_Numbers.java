@@ -1,3 +1,4 @@
+package Java;
 import java.util.Scanner;
 
 public class Positive_Negative_Multiple_Numbers {

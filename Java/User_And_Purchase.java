@@ -1,3 +1,4 @@
+package Java;
 import java.util.Scanner;
 
 public class User_And_Purchase {
